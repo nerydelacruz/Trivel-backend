@@ -27,3 +27,8 @@ dependencies {
 tasks.named('test') {
 	useJUnitPlatform()
 }
+
+// Solo el JAR ejecutable (bootJar). Sin el "-plain.jar" para que Azure despliegue el correcto.
+tasks.named('jar') {
+	enabled = false
+}
